@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Stock Price Predictor</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <h1>📈 Stock Price Prediction</h1>
+  <div>
+    <input id="stock" placeholder="Enter Stock Symbol (e.g. AAPL)">
+    <select id="period">
+      <option value="15">Next 15 Days</option>
+      <option value="30">Next 30 Days</option>
+    </select>
+    <button onclick="predict()">Predict</button>
+  </div>
+  <canvas id="chart" width="1000" height="400"></canvas>
+  <script src="/static/script.js"></script>
+</body>
+</html>
